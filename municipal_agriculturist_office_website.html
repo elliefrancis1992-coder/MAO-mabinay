@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official information and services of the Municipal Agriculturist Office of Mabinay, Negros Oriental.">
+  <title>Municipal Agriculturist Office | Mabinay</title>
+  <style>
+    :root{--green:#176b3a;--deep:#104b2a;--lime:#e8f3e8;--gold:#f2c14e;--ink:#243328;--muted:#617064;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fbfdfb}
+    header{background:var(--white);border-bottom:1px solid #e4ece5;position:sticky;top:0;z-index:5}
+    .nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--deep)}
+    .seal{width:48px;height:48px;border-radius:50%;background:var(--lime);display:grid;place-items:center;font-size:25px;border:2px solid #c8dfca}
+    nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--deep);text-decoration:none;font-size:14px;font-weight:700}nav a:hover{text-decoration:underline}
+    .hero{background:linear-gradient(110deg,rgba(9,61,32,.92),rgba(23,107,58,.78)),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+    .hero-inner{max-width:1100px;margin:auto;padding:86px 22px 92px}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:700;color:#f8d879}
+    h1{font-size:clamp(34px,5vw,58px);line-height:1.08;margin:12px 0 18px;max-width:760px}
+    .hero p{font-size:18px;max-width:650px;color:#eff8ef}
+    .btn{display:inline-block;margin-top:16px;background:var(--gold);color:#243328;text-decoration:none;padding:12px 20px;border-radius:6px;font-weight:700}
+    main{max-width:1100px;margin:auto;padding:54px 22px}
+    section{scroll-margin-top:90px;margin-bottom:58px}
+    h2{color:var(--deep);font-size:30px;margin:0 0 10px}
+    .intro{color:var(--muted);max-width:760px;margin:0 0 24px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border:1px solid #e4ece5;border-radius:10px;padding:22px;box-shadow:0 5px 18px rgba(20,65,35,.05)}
+    .card .emoji{font-size:28px}.card h3{margin:10px 0 6px;color:var(--deep)}.card p{margin:0;color:var(--muted);font-size:15px}
+    .about{background:var(--lime);padding:28px;border-radius:12px;display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center}
+    .about ul{margin:8px 0;padding-left:20px}.about li{margin:6px 0}
+    .notice{border-left:5px solid var(--gold);background:#fff9e8;padding:18px 20px;border-radius:5px}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .contact a{color:var(--green)}
+    footer{background:var(--deep);color:#e9f4ea;padding:25px 22px;text-align:center;font-size:14px}
+    footer p{margin:4px}
+    @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.grid{grid-template-columns:1fr}.about,.contact{grid-template-columns:1fr}.hero-inner{padding:64px 22px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="brand"><div class="seal" aria-hidden="true">🌾</div><div>Municipal Agriculturist Office<br><small>Mabinay, Negros Oriental</small></div></div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#programs">Programs</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<div class="hero" id="home">
+  <div class="hero-inner">
+    <div class="eyebrow">Serving farmers • Growing communities</div>
+    <h1>Growing a stronger and more sustainable agricultural community.</h1>
+    <p>Welcome to the Municipal Agriculturist Office. We support farmers, fisherfolk, and agricultural communities through services, programs, and information that help improve local livelihoods.</p>
+    <a class="btn" href="#services">Explore our services</a>
+  </div>
+</div>
+<main>
+  <section id="about">
+    <h2>About Our Office</h2>
+    <p class="intro">The Municipal Agriculturist Office works to promote productive, resilient, and sustainable agriculture in the municipality.</p>
+    <div class="about">
+      <div><h3>Our commitment</h3><p>We provide technical assistance, agricultural information, and program support to help improve farm productivity and the well-being of our farming and fishing communities.</p></div>
+      <div><h3>Our priorities</h3><ul><li>Improve agricultural productivity</li><li>Support farmers and fisherfolk</li><li>Promote sustainable farming practices</li><li>Strengthen food security and livelihoods</li></ul></div>
+    </div>
+  </section>
+  <section id="services">
+    <h2>Services</h2><p class="intro">Visit or contact our office for information on the following services. Requirements and schedules may vary by program.</p>
+    <div class="grid">
+      <article class="card"><div class="emoji">🌱</div><h3>Crop Production Assistance</h3><p>Basic technical guidance, crop production information, and support for farmers.</p></article>
+      <article class="card"><div class="emoji">🐄</div><h3>Livestock and Poultry</h3><p>Information and assistance on animal production, care, and related municipal programs.</p></article>
+      <article class="card"><div class="emoji">🧑‍🌾</div><h3>Farmer Support</h3><p>Guidance on farmer registration, agricultural programs, and available assistance.</p></article>
+      <article class="card"><div class="emoji">🛡️</div><h3>Agricultural Insurance</h3><p>Information and coordination support for eligible agricultural insurance services.</p></article>
+      <article class="card"><div class="emoji">🐟</div><h3>Fisheries Support</h3><p>Program information and assistance for local fisherfolk and fisheries activities.</p></article>
+      <article class="card"><div class="emoji">📋</div><h3>Certifications and Reports</h3><p>Guidance on agricultural certifications, inspections, and office documentation.</p></article>
+    </div>
+  </section>
+  <section id="programs">
+    <h2>Programs and Announcements</h2><p class="intro">Updates on municipal agriculture activities, trainings, distribution schedules, and farmer-related announcements will be posted here.</p>
+    <div class="notice"><strong>Announcement:</strong> Please visit or contact the Municipal Agriculturist Office for the latest program schedules, eligibility requirements, and application procedures.</div>
+  </section>
+  <section id="contact">
+    <h2>Contact Our Office</h2><p class="intro">For inquiries and assistance, please reach out through the municipal office.</p>
+    <div class="contact">
+      <div class="card"><h3>Office Information</h3><p><strong>Office:</strong> Municipal Agriculturist Office</p><p><strong>Municipality:</strong> Mabinay, Negros Oriental</p><p><strong>Office address:</strong> [Insert office address]</p><p><strong>Office hours:</strong> Monday–Friday, [Insert official hours]</p></div>
+      <div class="card"><h3>Get in Touch</h3><p><strong>Telephone:</strong> [Insert official contact number]</p><p><strong>Email:</strong> [Insert official email address]</p><p><strong>Facebook:</strong> <a href="#" aria-label="Add official Facebook page link">Add official Facebook page link</a></p></div>
+    </div>
+  </section>
+</main>
+<footer><p><strong>Municipal Agriculturist Office</strong> | Mabinay, Negros Oriental</p><p>Working together for productive farms and resilient communities.</p><p>© 2026 Municipal Agriculturist Office. All rights reserved.</p></footer>
+</body>
+</html>
